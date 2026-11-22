@@ -7,7 +7,10 @@
 	"bugs": {
 		"url": "https://github.com/native-typescript/stringifying-arktype-errors/issues"
 	},
-	"description": "",
+	"dependencies": {
+		"arktype": "3.0.10"
+	},
+	"description": "A stringifying ArkType errors library for better error messages.",
 	"devDependencies": {
 		"@commitlint/cli": "21.3.0",
 		"@commitlint/types": "21.3.0",
