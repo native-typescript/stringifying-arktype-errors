@@ -8,7 +8,7 @@
 		"url": "https://github.com/native-typescript/stringifying-arktype-errors/issues"
 	},
 	"dependencies": {
-		"arktype": "3.0.10"
+		"arktype": "3.0.11"
 	},
 	"description": "A stringifying ArkType errors library for better error messages.",
 	"devDependencies": {
